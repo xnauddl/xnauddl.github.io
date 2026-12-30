@@ -52,22 +52,73 @@
   .ph{background:#fff3c4;padding:0 4px;border-radius:4px}
   @media (max-width:720px){h1{font-size:32px}.feat,.plans{grid-template-columns:1fr}nav a{margin-left:12px}nav a:nth-child(1){display:none}td.c,th.c{width:56px}}
   footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--sub);font-size:13px}
+  .dim{color:var(--sub)}
+  .plan p.for{margin:4px 0 0;font-size:14px}
+  .plan p.fine{font-size:13px}
+  .shots{padding-bottom:56px}
+  .shots .big{width:100%;border-radius:12px;display:block;box-shadow:0 4px 24px rgba(0,0,0,.08)}
+  .shots .row4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+  .shots .row4 img{width:100%;border-radius:8px;display:block}
+  #semantic-dark{background:var(--soft)}
+  .tag.dark{background:var(--ink);color:#fff}
+  .sd{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  .sd img{width:100%;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.1);display:block}
+  .sd h3{margin:16px 0 6px;font-size:18px}
+  .sd ul{margin:0;padding-left:18px;color:var(--sub);font-size:15px}
+  .sd .more{margin:10px 0 0;font-size:14px}
+  .sd .more a{color:var(--blue)}
+  @media (max-width:720px){.shots .row4{grid-template-columns:repeat(2,1fr)}.sd{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <div class="logo">Design System Linker</div>
-  <nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#refunds">Refunds</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#features">Features</a><a href="guide/">How to use</a><a href="#pricing">Pricing</a><a href="#refunds">Refunds</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main>
 <div class="wrap hero">
-  <span class="tag">Figma plugin · launching on Figma Community</span>
-  <h1>Turn your designs into a design system — variables, names and components.</h1>
-  <p class="lead">Design System Linker reads the layers you select, creates Figma variables from their values, links only exact matches, renames layers by role, and builds component sets from frames — without changing your original design.</p>
+  <span class="tag">Figma plugin · now on Figma Community</span>
+  <h1>Turn your designs into a design system — with Semantic variables and dark mode.</h1>
+  <p class="lead">Design System Linker reads the layers you select, creates Figma variables from their values, links only exact matches, renames layers by role, and builds component sets from frames — without changing your original design. Pro adds Semantic variables and dark mode, made for you.</p>
   <div class="cta">
-    <a class="btn primary" href="#pricing">Get Pro</a>
-    <a class="btn ghost" href="#features">See features</a>
+    <a class="btn primary" href="https://www.figma.com/community/plugin/1717442402186183390">Get it on Figma Community</a>
+    <a class="btn ghost" href="guide/">How to use</a>
+    <a class="btn ghost" href="#pricing">Get Pro</a>
+  </div>
+</div>
+
+<div class="wrap shots">
+  <img class="big" src="img/thumbnail-1920x1080.png" alt="Design System Linker plugin window with variables, names and components">
+</div>
+
+<section id="semantic-dark"><div class="wrap">
+  <span class="tag dark">Pro</span>
+  <h2 style="margin-top:12px">Semantic variables and dark mode, made for you</h2>
+  <p class="sec-sub">The core of a design system you can keep up. Name colors by what they do — then change a theme or add dark mode without touching layers.</p>
+  <div class="sd">
+    <div>
+      <img src="img/vars.png" alt="Variables tab with Semantic colors in Light and Dark" loading="lazy">
+      <h3>Semantic variables</h3>
+      <ul><li>Created while you connect — named by use, like color/background/brand</li><li>Also from one brand color, or from your code’s JSON</li><li>Change one Global color, every Semantic that points to it follows</li></ul>
+      <p class="more"><a href="guide/#semantic">How it works →</a></p>
+    </div>
+    <div>
+      <img src="img/dark-after.png" alt="Dark mode screen with Light and Dark values" loading="lazy">
+      <h3>Dark mode</h3>
+      <ul><li>One click picks a dark color for each Semantic color named by use</li><li>Light backgrounds go dark, text goes light, colored fills stay</li><li>Your own Dark edits stay when you run it again</li></ul>
+      <p class="more"><a href="guide/#dark">How it works →</a></p>
+    </div>
+  </div>
+  <p class="note">Dark mode works if you’re on a paid Figma plan — Professional, Education, Organization, Government or Enterprise.</p>
+</div></section>
+
+<div class="wrap shots" style="padding-top:56px">
+  <div class="row4">
+    <img src="img/carousel-1-variables.png" alt="Values to variables" loading="lazy">
+    <img src="img/carousel-2-link.png" alt="Connect only exact matches" loading="lazy">
+    <img src="img/carousel-3-rename.png" alt="Rename layers by role" loading="lazy">
+    <img src="img/carousel-4-components.png" alt="Frames to component set" loading="lazy">
   </div>
 </div>
 
@@ -102,7 +153,7 @@
       <tr><td>Global variables, brand palette, link to existing variables</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
       <tr><td>Variables tab: edit, export, import JSON (new values), find unused</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
       <tr><td>Layer naming</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-      <tr><td>Component builder</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
+      <tr><td>Component builder <span class="dim">(free while in beta)</span></td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
       <tr><td>Find duplicate variables and styles</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
       <tr><td>Semantic variables (created automatically while linking)</td><td class="c no">—</td><td class="c yes">✓</td></tr>
       <tr><td>Dark mode for your color variables</td><td class="c no">—</td><td class="c yes">✓</td></tr>
@@ -122,13 +173,15 @@
     </div>
     <div class="plan best">
       <h3>Pro · Lifetime</h3>
+      <p class="for">For designers and teams who keep many screens as a design system.</p>
       <div class="launch">Launch price</div>
       <div class="price">$49.90 <small>one time</small></div>
       <p>Pay once, keep Pro.</p>
+      <p class="fine">Dark mode works on paid Figma plans. Other Pro features work on any Figma plan, except JSON mode sets. On Figma’s free plan? Try the free tools first.</p>
       <a class="btn primary" href="https://buy.polar.sh/polar_cl_9d7iWjsNgNJiino880iJxjZqWbJiq3b3jQn7L49XuXC">Buy lifetime</a>
     </div>
   </div>
-  <p class="note">Dark mode and JSON mode sets need a Figma plan with variable modes — Professional, Education, Organization, Government or Enterprise. Figma's free Starter plan can't add modes.</p>
+  <p class="note">Dark mode and JSON mode sets work if you’re on a paid Figma plan — Professional, Education, Organization, Government or Enterprise.</p>
   <p class="note">One license key works for one Figma account, on any number of devices. Prices in USD; sales tax or VAT may be added at checkout.</p>
 </div></section>
 
