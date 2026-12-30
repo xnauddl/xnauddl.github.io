@@ -37,3 +37,4 @@ a{color:var(--blue)}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--sub);font-size:13px}
 @media (max-width:760px){h1{font-size:28px}.row{grid-template-columns:1fr}nav a{margin-left:12px}nav a.hide-m{display:none}}
 h3{font-size:17px;margin:28px 0 10px}
+.mini{font-size:14px;margin:0 0 8px;display:block}.mini a{color:var(--blue);text-decoration:none}
